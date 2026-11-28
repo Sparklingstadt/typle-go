@@ -1,0 +1,42 @@
+{
+  "checking": "ログイン状態を確認中",
+  "signIn": "ログイン",
+  "signInIntro": "<b>Sparklingstadt ID</b>または<b>GitHub</b>のアカウントでログインできます。Sparklingstadt IDは、Sparklingstadtのサービスで共通して使えるアカウントです。",
+  "signInWithSid": "Sparklingstadt IDでログイン",
+  "signInWithGitHub": "GitHubでログイン",
+  "signInDemo": "デモアカウントで試す",
+  "demoNote": "アカウントがなくても試せます。見学に来た方みんなで使う共有のアカウントなので、入力した内容はほかの人にも見えます。毎日 4:00（日本時間）に元に戻ります。",
+  "signInNote": "ログインに使ったアカウントごとに、リストと練習記録が保存されます。次からも同じ方法でログインしてください。",
+  "signInFailed": "ログインできませんでした。もう一度お試しください。",
+  "githubUser": "GitHubユーザー",
+  "ffpfUser": "FFPF IDユーザー",
+  "sidUser": "Sparklingstadt IDユーザー",
+  "menu": "アカウントメニュー",
+  "signedInWithGitHub": "GitHubでログイン中",
+  "signedInWithFfpf": "FFPF IDでログイン中",
+  "signedInWithSid": "Sparklingstadt IDでログイン中",
+  "signedInWithPassword": "IDでログイン中",
+  "manageDevices": "端末を管理",
+  "signOut": "ログアウト",
+  "signOutFailed": "ログアウトできませんでした。もう一度お試しください。",
+  "localLogin": {
+    "title": "このMacでTypleを使う",
+    "description": "国名193か国の練習を始められます。リストと練習記録は、このMacの専用データベースに保存されます。",
+    "start": "練習を始める",
+    "failed": "ログインできませんでした。もう一度お試しください。"
+  },
+  "typingDemo": {
+    "word1": {
+      "input": "youkoso",
+      "meaning": "ようこそ"
+    },
+    "word2": {
+      "input": "renshuu",
+      "meaning": "練習"
+    },
+    "word3": {
+      "input": "taipingu",
+      "meaning": "タイピング"
+    }
+  }
+}

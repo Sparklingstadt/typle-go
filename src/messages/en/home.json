@@ -1,0 +1,65 @@
+{
+  "welcome": {
+    "title": "Typing practice with your own words.",
+    "text": "Start practicing with an official pack, or create a list of the words you want to learn.",
+    "lists": "{count, plural, one {# word list} other {# word lists}}",
+    "practices": "{count, plural, one {# practice completed} other {# practices completed}}",
+    "navLabel": "Get started",
+    "play": "Practice",
+    "create": "Create a word list",
+    "records": "View records",
+    "help": {
+      "title": "New to Typle",
+      "guide": {
+        "title": "How to use",
+        "text": "Starting a practice, making word lists, reading your records"
+      },
+      "about": {
+        "title": "About Typle",
+        "text": "What it does, where your data is kept, the version"
+      }
+    }
+  },
+  "preview": {
+    "title": "As you practice, your progress appears here",
+    "badge": "Sample",
+    "text": "Below is sample data. Once you practice, your week, the lists to practice next, your weak words, and each list's trend are shown from your own records."
+  },
+  "storage": "You can use every practice and editing feature without signing in. Word lists, practice history, and devices are saved in this browser. Signing in (with Sparklingstadt ID or GitHub) switches to a separate storage location, your account, which syncs across devices. Data in the browser is not moved automatically.",
+  "storageAccount": "You are signed in, so your word lists, practice history, and devices are saved to your account and synced with other devices and browsers signed in to the same account. They are kept separately from data saved in this browser without signing in.",
+  "links": "<guide>How to use</guide> / <about>About Typle</about>",
+  "tour": {
+    "title": "Getting started",
+    "step": "Step {current} of {total}",
+    "later": "Later",
+    "next": "Next",
+    "interests": {
+      "title": "Choose your interests",
+      "text": "Each choice adds your first practice on the right. You can change them later in Interests.",
+      "heading": "What do you want to type?"
+    },
+    "packs": {
+      "title": "Follow packs",
+      "follow": "Follow",
+      "following": "Following…",
+      "more": "<catalog>See more in the catalog</catalog>",
+      "select": "Select {name}",
+      "stats": "{lists, plural, one {# list} other {# lists}} · {words, plural, one {# word} other {# words}}",
+      "first": "First list: {list}",
+      "retryInterests": "Save interests again",
+      "heading": "{count, plural, =1 {Start with this one} other {Start with these #}}",
+      "keys": "<key>1</key>–<key>{last}</key> to toggle, <key>←</key> to go back to interests",
+      "back": "Back"
+    },
+    "start": {
+      "title": "Start practice",
+      "text": "Try typing the first word of “{pack}”. You can choose your other packs on the Practice screen.",
+      "button": "Start practice",
+      "heading": "You’re all set"
+    },
+    "panel": {
+      "title": "Your first practice",
+      "empty": "Choose interests and your practice appears here."
+    }
+  }
+}

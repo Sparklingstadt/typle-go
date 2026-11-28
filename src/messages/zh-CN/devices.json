@@ -1,0 +1,66 @@
+{
+  "title": "设备",
+  "description": "登记练习时使用的电脑和键盘。在“<link>开始练习</link>”中选择后，记录中会保留练习时使用的设备。",
+  "usage": "练习 {count} 次 · 最近 {day}",
+  "neverUsed": "尚未练习",
+  "listHeading": "已登记的设备",
+  "count": "{count} 台",
+  "add": "添加设备",
+  "limit": "最多可以登记 {max} 台设备。删除不再使用的设备后即可添加。",
+  "inUse": "使用中",
+  "inUseDetail": "此浏览器练习时使用的设备",
+  "defaultDetail": "无需登记即可使用的设备。不能重命名或删除。",
+  "edit": "编辑",
+  "editLabel": "编辑 {name}",
+  "delete": "删除",
+  "deleteLabel": "删除 {name}",
+  "added": "已添加设备“{name}”。",
+  "saved": "已保存设备“{name}”。",
+  "deleted": "已删除设备“{name}”。",
+  "deleteTitle": "要删除设备“{name}”吗？",
+  "deleteDescription": "{removal}{records}{current, select, yes {此浏览器练习时使用的设备将恢复为“默认”。} other {}}",
+  "deleteRemoval": "将从列表中删除“{name}”。",
+  "deleteRecords": "在此设备上练习的 {count} 次记录不会被删除，并保留练习时的设备名称。",
+  "deleteNoRecords": "没有在此设备上练习的记录。",
+  "empty": {
+    "title": "尚未登记任何设备",
+    "description": "在“开始练习”中选择已登记的设备后，记录中会保留练习时使用的设备，便于按设备比较记录。",
+    "example": "例：MacBook Air（JIS）、台式机＋HHKB（US）"
+  },
+  "current": {
+    "heading": "此浏览器练习时使用的设备",
+    "change": "更改",
+    "changeLabel": "更改此浏览器练习时使用的设备（当前：{device}）",
+    "practice": "开始练习",
+    "noteSelected": "在“开始练习”中练习时，记录中会保留此设备。每个浏览器分别记住选择，因此可以为每台电脑分别选择。",
+    "noteUnselected": "未选择时，练习记录中不保留设备。每个浏览器分别记住选择，因此可以为每台电脑分别选择。"
+  },
+  "dialog": {
+    "addTitle": "添加设备",
+    "editTitle": "编辑设备",
+    "addDescription": "登记练习时使用的设备。",
+    "editDescription": "更改显示名称和键盘布局・备注。",
+    "name": "设备名称",
+    "namePlaceholder": "例：MacBook Air",
+    "nameHelp": "显示在练习页面的设备菜单和练习记录中。",
+    "layout": "键盘布局・备注",
+    "optional": "（可选）",
+    "layoutPlaceholder": "例：JIS、US",
+    "layoutHelp": "写下键盘布局或设置的区别，比较记录时更容易分辨。",
+    "renameNote": "即使更改名称，以往的练习记录（{count} 次）仍保留练习时的名称。",
+    "use": "设为此浏览器练习时使用的设备",
+    "useHelp": "在“开始练习”中练习时，记录中会保留此设备。"
+  },
+  "menu": {
+    "label": "使用设备：{device}",
+    "locked": "练习中无法更改设备",
+    "change": "更改使用设备",
+    "unselected": "设备：未选择",
+    "heading": "使用设备（仅可在开始练习前更改）",
+    "manage": "管理设备"
+  },
+  "choice": {
+    "notSelected": "未选择",
+    "none": "未选择（不记录设备）"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "title": "興趣",
+  "description": "可以追蹤符合興趣的官方包。官方包列表中也會優先顯示它們。",
+  "parents": {
+    "language": "語言",
+    "programming": "程式設計"
+  },
+  "childrenLabel": "{parent}：細分",
+  "children": {
+    "language": {
+      "zh": "中文",
+      "ru": "俄語",
+      "ko": "韓語",
+      "en": "英語",
+      "es": "西班牙語",
+      "fr": "法語",
+      "de": "德語",
+      "cs": "捷克語",
+      "ja": "日語"
+    },
+    "programming": {
+      "go": "Go",
+      "kotlin": "Kotlin",
+      "java": "Java",
+      "typescript": "TypeScript",
+      "php": "PHP",
+      "ruby": "Ruby",
+      "sql": "SQL",
+      "linux": "Linux",
+      "vim": "Vim",
+      "test": "測試",
+      "node": "Node.js",
+      "shell": "Shell",
+      "cloud": "雲端"
+    }
+  },
+  "packs": {
+    "title": "符合興趣的官方包",
+    "description": "按「新增」會追蹤已開啟開關的包。關閉追蹤中包的開關，會取消追蹤。勾選的包可以用下方的按鈕一次追蹤或取消追蹤。",
+    "pick": "選擇興趣後，符合的官方包會顯示在這裡。",
+    "none": "沒有符合所選興趣的官方包。",
+    "lists": "包含的單字列表",
+    "separator": "、",
+    "switch": "追蹤 {name}",
+    "select": "選擇 {name}",
+    "selectAll": "全選",
+    "selected": "已選擇 {count} 個",
+    "followSelected": "追蹤所選",
+    "unfollowSelected": "取消追蹤所選",
+    "add": "新增",
+    "saving": "儲存中…",
+    "done": "{followed, plural, =0 {} other {已追蹤 # 個包。}}{unfollowed, plural, =0 {} other {已取消追蹤 # 個包。}}",
+    "confirmTitle": "包含取消追蹤",
+    "confirmDescription": "將取消追蹤{names}。這些包的練習紀錄也會刪除。"
+  }
+}

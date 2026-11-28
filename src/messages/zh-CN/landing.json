@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Typle | 打字记住你想学的词",
+    "description": "一款免费的打字应用，可以边打边记编程命令和语法，也可以记外语单词。使用 {total} 个官方列表或自己的单词列表练习，无需登录。"
+  },
+  "hero": {
+    "eyebrow": "免费，无需登录",
+    "title": "打字记住你想学的词。",
+    "lead": "Typle 是一款可以用自己的单词列表或官方单词包练习的打字应用。无论是编程命令和语法，还是外语单词，都能边打边记。",
+    "play": "无需登录，开始练习",
+    "catalog": "查看官方单词包",
+    "home": "前往首页"
+  },
+  "packs": {
+    "title": "官方单词包",
+    "lead": "关注 {total} 个官方列表中的任意一个，即可马上开始练习。",
+    "programming": {
+      "title": "编程",
+      "count": "{count} 个列表",
+      "text": "Go、Java、Kotlin、TypeScript 等语言的语法，Linux、Vim、AWS CLI 等工具的命令，以及 PostgreSQL 的错误代码。"
+    },
+    "languages": {
+      "title": "语言",
+      "count": "{count} 个列表",
+      "text": "中文（HSK 五级、六级）、韩语、英语、法语、德语、西班牙语、俄语和捷克语的单词与句型。中文和韩语还可以用手写练习。"
+    }
+  },
+  "features": {
+    "title": "可以做什么",
+    "own": {
+      "title": "用自己的单词列表练习",
+      "text": "添加想记住的单词并进行练习。显示的单词和要输入的字符可以不同，也可以从 CSV 文件导入。"
+    },
+    "recall": {
+      "title": "凭记忆打字",
+      "text": "隐藏答案、以备注作为提示的模式，可以检验自己是否真的记住了每个单词。"
+    },
+    "records": {
+      "title": "用记录确认进步",
+      "text": "每次都会记录速度、正确率和错误数，可以通过个人最佳和变化趋势回顾自己的进步。"
+    }
+  },
+  "storage": {
+    "title": "数据保存在哪里",
+    "text": "无需登录即可使用全部功能。数据保存在此浏览器中，登录（Sparklingstadt ID 或 GitHub）后可以在多台设备之间同步。",
+    "more": "<guide>使用方法</guide> ／ <about>关于 Typle</about>"
+  },
+  "try": {
+    "badge": "在这里试打",
+    "progress": "{name} · {current} / {total} 个词",
+    "label": "输入",
+    "hint": "输入上面的词即可进入下一个。在这里输入的内容不会被记录。",
+    "done": "已输入 {count} 个词。继续用这个单词包练习，就会留下记录。",
+    "continue": "继续用这个单词包练习",
+    "starting": "正在准备…"
+  }
+}

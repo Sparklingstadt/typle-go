@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "关于 Typle | Typle",
+    "description": "介绍 Typle 的功能、数据的保存位置、访问统计中发送的信息以及版本。"
+  },
+  "title": "关于 Typle",
+  "intro": "一款可以用自己创建的单词列表进行练习的打字应用。添加喜欢的词语进行练习，并通过最佳记录回顾自己的进步。",
+  "play": "开始练习",
+  "guide": "使用方法",
+  "features": {
+    "title": "主要功能",
+    "create": {
+      "title": "创建包",
+      "description": "添加想要记住的单词。显示的单词和要输入的字符可以分别指定，也可以从 CSV 文件添加。"
+    },
+    "play": {
+      "title": "开始练习",
+      "description": "实时显示速度、正确率和错误数，并标出输错字符的位置。"
+    },
+    "rankings": {
+      "title": "最佳记录",
+      "description": "通过个人最佳、最近 5 次的平均值和用时变化确认自己的进步。"
+    }
+  },
+  "storage": {
+    "title": "数据的保存位置",
+    "text": "登录是可选的。保存位置取决于是否已登录，两处的数据分开保存（不会自动迁移）。",
+    "more": "详细说明请参阅<link>使用方法中的“保存位置与数据”</link>。"
+  },
+  "places": {
+    "current": "当前保存位置",
+    "browser": {
+      "title": "此浏览器",
+      "condition": "未登录时",
+      "p1": "保存在此浏览器的 LocalStorage 中",
+      "p2": "不与其他设备或浏览器同步",
+      "p3": "清除浏览器数据后会丢失"
+    },
+    "account": {
+      "title": "账号",
+      "condition": "登录时",
+      "p1": "保存在账号专用的服务器上",
+      "p2": "在登录的设备上使用相同的数据",
+      "p3": "保存需要联网"
+    }
+  },
+  "analytics": {
+    "title": "访问统计",
+    "text": "为了了解哪些页面被浏览以及浏览次数，我们使用 Vercel Web Analytics 统计页面浏览量。只发送页面地址（不含 ? 之后的部分）、来源页面、浏览器、操作系统和国家。不使用 Cookie，也不会发送你的单词列表和练习记录。"
+  },
+  "version": {
+    "title": "版本与开发",
+    "version": "版本",
+    "tech": "使用的技术",
+    "techList": "Next.js、React、PostgreSQL（Neon）",
+    "source": "源代码",
+    "newTab": "（在新标签页中打开）",
+    "public": "这是一个公开仓库，任何人都可以查看源代码。",
+    "licenses": "许可证",
+    "licensesLink": "开源许可证"
+  },
+  "licenses": {
+    "meta": {
+      "title": "许可证 | Typle",
+      "description": "Typle 使用的开源软件和模型及其许可证。"
+    },
+    "back": "关于 Typle",
+    "title": "开源许可证",
+    "intro": "Typle 使用了以下开源软件和模型。点击名称可打开项目页面。完整的许可证文本汇总在“全部许可证文本”中。",
+    "fullText": "全部许可证文本",
+    "filter": "按名称或许可证筛选",
+    "count": "{total} 项中的 {shown} 项",
+    "loading": "正在加载…",
+    "failed": "无法加载许可证列表。",
+    "newTab": "（在新标签页中打开）",
+    "noText": "（软件包中没有许可证文本）"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Centres d’intérêt",
+  "description": "Suivez les packs officiels qui correspondent à vos centres d’intérêt. La liste des packs officiels les affiche aussi en premier.",
+  "parents": {
+    "language": "Langues",
+    "programming": "Programmation"
+  },
+  "childrenLabel": "{parent} : précisions",
+  "children": {
+    "language": {
+      "zh": "Chinois",
+      "ru": "Russe",
+      "ko": "Coréen",
+      "en": "Anglais",
+      "es": "Espagnol",
+      "fr": "Français",
+      "de": "Allemand",
+      "cs": "Tchèque",
+      "ja": "Japonais"
+    },
+    "programming": {
+      "go": "Go",
+      "kotlin": "Kotlin",
+      "java": "Java",
+      "typescript": "TypeScript",
+      "php": "PHP",
+      "ruby": "Ruby",
+      "sql": "SQL",
+      "linux": "Linux",
+      "vim": "Vim",
+      "test": "Tests",
+      "node": "Node.js",
+      "shell": "Shell",
+      "cloud": "Cloud"
+    }
+  },
+  "packs": {
+    "title": "Packs officiels pour vos centres d’intérêt",
+    "description": "« Ajouter » suit les packs activés. Désactiver un pack suivi arrête de le suivre. Cochez des packs pour les suivre ou ne plus les suivre d’un coup avec les boutons du bas.",
+    "pick": "Choisissez des centres d’intérêt pour voir ici les packs officiels qui y correspondent.",
+    "none": "Aucun pack officiel ne correspond aux centres d’intérêt choisis.",
+    "lists": "Listes de mots",
+    "separator": ", ",
+    "switch": "Suivre {name}",
+    "select": "Sélectionner {name}",
+    "selectAll": "Tout sélectionner",
+    "selected": "{count, plural, one {# sélectionnée} other {# sélectionnées}}",
+    "followSelected": "Suivre la sélection",
+    "unfollowSelected": "Ne plus suivre la sélection",
+    "add": "Ajouter",
+    "saving": "Enregistrement…",
+    "done": "{followed, plural, =0 {} one {# pack suivi. } other {# packs suivis. }}{unfollowed, plural, =0 {} one {# pack n’est plus suivi.} other {# packs ne sont plus suivis.}}",
+    "confirmTitle": "Cela inclut l’arrêt du suivi",
+    "confirmDescription": "Vous ne suivrez plus {names}. Leur historique d’entraînement sera aussi supprimé."
+  }
+}

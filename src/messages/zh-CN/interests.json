@@ -1,0 +1,56 @@
+{
+  "title": "兴趣",
+  "description": "可以关注符合兴趣的官方包。官方包列表中也会优先显示它们。",
+  "parents": {
+    "language": "语言",
+    "programming": "编程"
+  },
+  "childrenLabel": "{parent}：细分",
+  "children": {
+    "language": {
+      "zh": "中文",
+      "ru": "俄语",
+      "ko": "韩语",
+      "en": "英语",
+      "es": "西班牙语",
+      "fr": "法语",
+      "de": "德语",
+      "cs": "捷克语",
+      "ja": "日语"
+    },
+    "programming": {
+      "go": "Go",
+      "kotlin": "Kotlin",
+      "java": "Java",
+      "typescript": "TypeScript",
+      "php": "PHP",
+      "ruby": "Ruby",
+      "sql": "SQL",
+      "linux": "Linux",
+      "vim": "Vim",
+      "test": "测试",
+      "node": "Node.js",
+      "shell": "Shell",
+      "cloud": "云"
+    }
+  },
+  "packs": {
+    "title": "符合兴趣的官方包",
+    "description": "点击“添加”会关注已打开开关的包。关闭已关注包的开关，会取消关注。勾选的包可以用下方的按钮一次性关注或取消关注。",
+    "pick": "选择兴趣后，符合的官方包会显示在这里。",
+    "none": "没有符合所选兴趣的官方包。",
+    "lists": "包含的单词列表",
+    "separator": "、",
+    "switch": "关注 {name}",
+    "select": "选择 {name}",
+    "selectAll": "全选",
+    "selected": "已选择 {count} 个",
+    "followSelected": "关注所选",
+    "unfollowSelected": "取消关注所选",
+    "add": "添加",
+    "saving": "保存中…",
+    "done": "{followed, plural, =0 {} other {已关注 # 个包。}}{unfollowed, plural, =0 {} other {已取消关注 # 个包。}}",
+    "confirmTitle": "包含取消关注",
+    "confirmDescription": "将取消关注{names}。这些包的练习记录也会删除。"
+  }
+}

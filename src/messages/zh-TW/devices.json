@@ -1,0 +1,66 @@
+{
+  "title": "裝置",
+  "description": "登錄練習時使用的電腦和鍵盤。在「<link>開始練習</link>」中選擇後，紀錄中會保留練習時使用的裝置。",
+  "usage": "練習 {count} 次 · 最近 {day}",
+  "neverUsed": "尚未練習",
+  "listHeading": "已登錄的裝置",
+  "count": "{count} 台",
+  "add": "新增裝置",
+  "limit": "最多可以登錄 {max} 台裝置。刪除不再使用的裝置後即可新增。",
+  "inUse": "使用中",
+  "inUseDetail": "此瀏覽器練習時使用的裝置",
+  "defaultDetail": "無需登錄即可使用的裝置。無法重新命名或刪除。",
+  "edit": "編輯",
+  "editLabel": "編輯 {name}",
+  "delete": "刪除",
+  "deleteLabel": "刪除 {name}",
+  "added": "已新增裝置「{name}」。",
+  "saved": "已儲存裝置「{name}」。",
+  "deleted": "已刪除裝置「{name}」。",
+  "deleteTitle": "要刪除裝置「{name}」嗎？",
+  "deleteDescription": "{removal}{records}{current, select, yes {此瀏覽器練習時使用的裝置將恢復為「預設」。} other {}}",
+  "deleteRemoval": "將從清單中刪除「{name}」。",
+  "deleteRecords": "在此裝置上練習的 {count} 次紀錄不會被刪除，並保留練習時的裝置名稱。",
+  "deleteNoRecords": "沒有在此裝置上練習的紀錄。",
+  "empty": {
+    "title": "尚未登錄任何裝置",
+    "description": "在「開始練習」中選擇已登錄的裝置後，紀錄中會保留練習時使用的裝置，方便依裝置比較紀錄。",
+    "example": "例：MacBook Air（JIS）、桌上型電腦＋HHKB（US）"
+  },
+  "current": {
+    "heading": "此瀏覽器練習時使用的裝置",
+    "change": "變更",
+    "changeLabel": "變更此瀏覽器練習時使用的裝置（目前：{device}）",
+    "practice": "開始練習",
+    "noteSelected": "在「開始練習」中練習時，紀錄中會保留此裝置。每個瀏覽器會分別記住選擇，因此可以為每台電腦分別選擇。",
+    "noteUnselected": "未選擇時，練習紀錄中不會保留裝置。每個瀏覽器會分別記住選擇，因此可以為每台電腦分別選擇。"
+  },
+  "dialog": {
+    "addTitle": "新增裝置",
+    "editTitle": "編輯裝置",
+    "addDescription": "登錄練習時使用的裝置。",
+    "editDescription": "變更顯示名稱與鍵盤配置・備註。",
+    "name": "裝置名稱",
+    "namePlaceholder": "例：MacBook Air",
+    "nameHelp": "會顯示在練習畫面的裝置選單與練習紀錄中。",
+    "layout": "鍵盤配置・備註",
+    "optional": "（選填）",
+    "layoutPlaceholder": "例：JIS、US",
+    "layoutHelp": "寫下鍵盤配置或設定的差異，比較紀錄時更容易辨識。",
+    "renameNote": "即使變更名稱，過去的練習紀錄（{count} 次）仍會保留練習時的名稱。",
+    "use": "設為此瀏覽器練習時使用的裝置",
+    "useHelp": "在「開始練習」中練習時，紀錄中會保留此裝置。"
+  },
+  "menu": {
+    "label": "使用裝置：{device}",
+    "locked": "練習中無法變更裝置",
+    "change": "變更使用裝置",
+    "unselected": "裝置：未選擇",
+    "heading": "使用裝置（僅能在開始練習前變更）",
+    "manage": "管理裝置"
+  },
+  "choice": {
+    "notSelected": "未選擇",
+    "none": "未選擇（不記錄裝置）"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "title": "関心",
+  "description": "選んだ関心に合う公式パックをフォローできます。公式パックの一覧でも、合うパックを先に表示します。",
+  "parents": {
+    "language": "語学",
+    "programming": "プログラミング"
+  },
+  "childrenLabel": "{parent}の関心",
+  "children": {
+    "language": {
+      "zh": "中国語",
+      "ru": "ロシア語",
+      "ko": "韓国語",
+      "en": "英語",
+      "es": "スペイン語",
+      "fr": "フランス語",
+      "de": "ドイツ語",
+      "cs": "チェコ語",
+      "ja": "日本語"
+    },
+    "programming": {
+      "go": "Go",
+      "kotlin": "Kotlin",
+      "java": "Java",
+      "typescript": "TypeScript",
+      "php": "PHP",
+      "ruby": "Ruby",
+      "sql": "SQL",
+      "linux": "Linux",
+      "vim": "Vim",
+      "test": "テスト",
+      "node": "Node.js",
+      "shell": "シェル",
+      "cloud": "クラウド"
+    }
+  },
+  "packs": {
+    "title": "関心に合う公式パック",
+    "description": "スイッチをオンにしたパックを「追加」でフォローします。フォロー中のパックのスイッチをオフにすると、フォローを解除します。チェックを付けたパックは、下の「まとめてフォロー」「まとめて解除」で一度にフォローしたり、フォローを解除したりできます。",
+    "pick": "関心を選ぶと、合う公式パックがここに並びます。",
+    "none": "選んだ関心に合う公式パックはありません。",
+    "lists": "含まれる単語リスト",
+    "separator": "、",
+    "switch": "{name} をフォローする",
+    "select": "{name} を選ぶ",
+    "selectAll": "すべて選択",
+    "selected": "{count}個を選択中",
+    "followSelected": "まとめてフォロー",
+    "unfollowSelected": "まとめて解除",
+    "add": "追加",
+    "saving": "保存中…",
+    "done": "{followed, plural, =0 {} other {#個のパックをフォローしました。}}{unfollowed, plural, =0 {} other {#個のパックのフォローを解除しました。}}",
+    "confirmTitle": "フォローの解除を含みます",
+    "confirmDescription": "{names}のフォローを解除します。これらのパックの記録も消えます。"
+  }
+}

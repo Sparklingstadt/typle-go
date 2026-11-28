@@ -1,0 +1,66 @@
+{
+  "title": "Devices",
+  "description": "Register the computers and keyboards you practise on. Choose one in “<link>Practice</link>” and your records will show which device you used.",
+  "usage": "Practised {count, plural, one {# time} other {# times}} · last {day}",
+  "neverUsed": "Not practised yet",
+  "listHeading": "Registered devices",
+  "count": "{count, plural, one {# device} other {# devices}}",
+  "add": "Add device",
+  "limit": "You can register up to {max} devices. Delete devices you no longer use to add more.",
+  "inUse": "In use",
+  "inUseDetail": "The device this browser uses for practice",
+  "defaultDetail": "Ready to use without registering. It can’t be renamed or deleted.",
+  "edit": "Edit",
+  "editLabel": "Edit {name}",
+  "delete": "Delete",
+  "deleteLabel": "Delete {name}",
+  "added": "Added the device “{name}”.",
+  "saved": "Saved the device “{name}”.",
+  "deleted": "Deleted the device “{name}”.",
+  "deleteTitle": "Delete the device “{name}”?",
+  "deleteDescription": "{removal} {records}{current, select, yes { The device this browser uses for practice will go back to “Default”.} other {}}",
+  "deleteRemoval": "“{name}” will be removed from the list.",
+  "deleteRecords": "The {count, plural, one {# record} other {# records}} practised on this device will not be deleted and will keep the device name used at the time.",
+  "deleteNoRecords": "There are no records practised on this device.",
+  "empty": {
+    "title": "No devices registered yet",
+    "description": "Choose a registered device in “Practice” and your records will show which device you used, so you can compare records by device.",
+    "example": "e.g. MacBook Air (JIS), Desktop + HHKB (US)"
+  },
+  "current": {
+    "heading": "Device this browser uses for practice",
+    "change": "Change",
+    "changeLabel": "Change the device this browser uses for practice (current: {device})",
+    "practice": "Practice",
+    "noteSelected": "When you practise in “Practice”, this device is saved with your records. Each browser remembers its own choice, so you can pick one per computer.",
+    "noteUnselected": "While nothing is selected, no device is saved with your records. Each browser remembers its own choice, so you can pick one per computer."
+  },
+  "dialog": {
+    "addTitle": "Add device",
+    "editTitle": "Edit device",
+    "addDescription": "Register a device you practise on.",
+    "editDescription": "Change the displayed name and the layout / notes.",
+    "name": "Device name",
+    "namePlaceholder": "e.g. MacBook Air",
+    "nameHelp": "Shown in the device menu on the practice screen and in your records.",
+    "layout": "Layout / notes",
+    "optional": " (optional)",
+    "layoutPlaceholder": "e.g. JIS, US",
+    "layoutHelp": "Noting the layout or settings makes it easier to tell records apart when comparing them.",
+    "renameNote": "Even if you rename it, your past records ({count, plural, one {# time} other {# times}}) keep the name used at the time.",
+    "use": "Use this device for practice in this browser",
+    "useHelp": "When you practise in “Practice”, this device is saved with your records."
+  },
+  "menu": {
+    "label": "Device: {device}",
+    "locked": "You can’t change the device during practice",
+    "change": "Change device",
+    "unselected": "Device: not selected",
+    "heading": "Device (can be changed only before you start)",
+    "manage": "Manage devices"
+  },
+  "choice": {
+    "notSelected": "Not selected",
+    "none": "Not selected (don’t record a device)"
+  }
+}

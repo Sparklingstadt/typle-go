@@ -1,0 +1,84 @@
+{
+  "title": "練習紀錄",
+  "intro": "依時間由新到舊顯示所有練習。各清單的前幾名請在<rankings>最佳紀錄</rankings>中查看，變化趨勢請在<home>首頁</home>查看。",
+  "filter": {
+    "pack": "包",
+    "allPacks": "所有包",
+    "list": "清單",
+    "allLists": "所有清單",
+    "device": "裝置",
+    "allDevices": "所有裝置",
+    "clear": "清除篩選",
+    "count": "{count, plural, other {# 筆}}",
+    "filteredCount": "{count, number} 筆 / 共 {total, number} 筆"
+  },
+  "filterMenu": {
+    "label": "依{name}篩選（目前：{current}）",
+    "all": "全部",
+    "count": "{count, plural, other {# 次}}"
+  },
+  "columns": {
+    "time": "時間",
+    "deviceWords": "裝置・單字數",
+    "listDevice": "清單・裝置",
+    "duration": "用時",
+    "accuracy": "正確率",
+    "perWord": "每個單字",
+    "mistakes": "錯誤"
+  },
+  "day": {
+    "heading": "{relative} · {date}",
+    "summary": "{count, plural, other {# 次}} · {duration}"
+  },
+  "recallBadge": "回憶",
+  "more": "顯示更多（剩餘 {count, number} 筆）",
+  "note": "單字數與裝置名稱為練習當時的資訊。",
+  "noteMissing": "「—」表示未記錄的項目（例如舊版本儲存的紀錄）。",
+  "row": {
+    "best": "最佳",
+    "bestTitle": "此清單的最佳紀錄（在目前單字數的紀錄中，依正確率由高到低、正確率相同時依用時由短到長排名第一）",
+    "words": "{count, plural, other {# 個單字}}",
+    "seconds": "{value} 秒",
+    "duration": "用時",
+    "accuracy": "正確率",
+    "lowAccuracy": "正確率低於 {limit}%",
+    "perWord": "每個單字",
+    "perWordUnit": "秒/字",
+    "mistakes": "錯誤",
+    "delete": "刪除",
+    "deleteLabel": "刪除{name}（{date} {time}）的紀錄"
+  },
+  "delete": {
+    "title": "要刪除這筆練習紀錄嗎？",
+    "description": "將刪除「{name}」的 1 筆紀錄。",
+    "done": "已刪除「{name}」的練習紀錄（{date} {time}）。",
+    "list": "清單",
+    "when": "日期時間・裝置",
+    "result": "結果",
+    "accuracy": "正確率 {value}",
+    "mistakes": "錯誤 {value}",
+    "bestNext": "這是此清單的最佳紀錄。刪除後，最佳紀錄將變為 {time}（{accuracy}）。",
+    "bestLast": "這是此清單的最佳紀錄。刪除後，此清單將沒有任何紀錄。"
+  },
+  "empty": {
+    "title": "還沒有練習紀錄",
+    "description": "在「開始練習」中把清單輸入到最後，用時、正確率、錯誤和使用的裝置就會記錄在這裡。",
+    "practice": "開始練習"
+  },
+  "filteredEmpty": {
+    "listTitle": "「{name}」還沒有紀錄",
+    "listDescription": "練習後，紀錄會顯示在這裡。",
+    "title": "沒有符合條件的紀錄",
+    "description": "請變更清單或裝置條件。",
+    "practiceList": "練習此清單"
+  },
+  "summary": {
+    "words": "{count, plural, other {# 個單字}}",
+    "runs": "練習 {count, plural, other {# 次}}",
+    "last": "最近 {day}",
+    "best": "最佳（{mode}）",
+    "rankings": "最佳紀錄",
+    "practice": "開始練習"
+  },
+  "modeWriting": "Handwriting"
+}

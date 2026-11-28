@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "關於 Typle | Typle",
+    "description": "說明 Typle 的功能、資料的儲存位置、流量統計會傳送的資訊以及版本。"
+  },
+  "title": "關於 Typle",
+  "intro": "一款可以用自己建立的單字清單練習的打字應用程式。加入喜歡的詞語來練習，並透過最佳紀錄回顧自己的進步。",
+  "play": "開始練習",
+  "guide": "使用說明",
+  "features": {
+    "title": "主要功能",
+    "create": {
+      "title": "建立包",
+      "description": "加入想記住的單字。顯示的單字與要輸入的字元可以分別指定，也可以從 CSV 檔案加入。"
+    },
+    "play": {
+      "title": "開始練習",
+      "description": "即時顯示速度、正確率與錯誤數，並標示打錯字元的位置。"
+    },
+    "rankings": {
+      "title": "最佳紀錄",
+      "description": "透過個人最佳、最近 5 次的平均與用時的變化，確認自己的進步。"
+    }
+  },
+  "storage": {
+    "title": "資料的儲存位置",
+    "text": "登入是選用的。儲存位置會依是否登入而不同，兩邊的資料分開儲存（不會自動移轉）。",
+    "more": "詳細說明請參閱<link>使用說明中的「儲存位置與資料」</link>。"
+  },
+  "places": {
+    "current": "目前的儲存位置",
+    "browser": {
+      "title": "此瀏覽器",
+      "condition": "未登入時",
+      "p1": "儲存在此瀏覽器的 LocalStorage 中",
+      "p2": "不會與其他裝置或瀏覽器同步",
+      "p3": "刪除瀏覽器資料後會消失"
+    },
+    "account": {
+      "title": "帳號",
+      "condition": "登入時",
+      "p1": "儲存在帳號專用的伺服器上",
+      "p2": "在登入的裝置上使用相同的資料",
+      "p3": "儲存時需要網路連線"
+    }
+  },
+  "analytics": {
+    "title": "流量統計",
+    "text": "為了了解哪些頁面被瀏覽以及瀏覽次數，我們使用 Vercel Web Analytics 統計頁面瀏覽量。只會傳送頁面網址（不含 ? 之後的部分）、來源頁面、瀏覽器、作業系統和國家。不使用 Cookie，也不會傳送你的單字清單和練習記錄。"
+  },
+  "version": {
+    "title": "版本與開發",
+    "version": "版本",
+    "tech": "使用的技術",
+    "techList": "Next.js、React、PostgreSQL（Neon）",
+    "source": "原始碼",
+    "newTab": "（在新分頁中開啟）",
+    "public": "這是公開的存放庫，任何人都可以檢視原始碼。",
+    "licenses": "授權",
+    "licensesLink": "開放原始碼授權"
+  },
+  "licenses": {
+    "meta": {
+      "title": "授權 | Typle",
+      "description": "Typle 使用的開放原始碼軟體和模型及其授權。"
+    },
+    "back": "關於 Typle",
+    "title": "開放原始碼授權",
+    "intro": "Typle 使用了以下開放原始碼軟體和模型。點選名稱可開啟專案頁面。完整的授權文字彙整在「全部授權文字」中。",
+    "fullText": "全部授權文字",
+    "filter": "依名稱或授權篩選",
+    "count": "{total} 項中的 {shown} 項",
+    "loading": "正在載入…",
+    "failed": "無法載入授權清單。",
+    "newTab": "（在新分頁中開啟）",
+    "noText": "（套件中沒有授權文字）"
+  }
+}

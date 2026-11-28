@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "About Typle | Typle",
+    "description": "What you can do with Typle, where your data is saved, what is sent for analytics, and the version."
+  },
+  "title": "About Typle",
+  "intro": "A typing app for practicing with word lists you create yourself. Add any words you like, practice them, and track your progress with your best records.",
+  "play": "Practice",
+  "guide": "How to use",
+  "features": {
+    "title": "What you can do",
+    "create": {
+      "title": "Create a pack",
+      "description": "Add the words you want to learn. The word to display and the characters to type can be set separately, and you can also add words from CSV files."
+    },
+    "play": {
+      "title": "Practice",
+      "description": "Speed, accuracy, and mistakes are shown as you type, along with where you typed a wrong character."
+    },
+    "rankings": {
+      "title": "Best records",
+      "description": "See your progress through your personal best, the average of your last 5 runs, and how your time has changed."
+    }
+  },
+  "storage": {
+    "title": "Where your data is saved",
+    "text": "Signing in is optional. Where data is saved depends on whether you are signed in, and the two are kept separately (nothing is moved automatically).",
+    "more": "See <link>“Storage and data” in How to use</link> for details."
+  },
+  "places": {
+    "current": "Current",
+    "browser": {
+      "title": "This browser",
+      "condition": "When you are not signed in",
+      "p1": "Saved in this browser’s LocalStorage",
+      "p2": "Not synced with other devices or browsers",
+      "p3": "Lost when you clear the browser’s data"
+    },
+    "account": {
+      "title": "Account",
+      "condition": "When signed in",
+      "p1": "Saved on a server dedicated to your account",
+      "p2": "The same data on every device you sign in on",
+      "p3": "Saving requires an internet connection"
+    }
+  },
+  "analytics": {
+    "title": "Analytics",
+    "text": "To see which pages are viewed and how often, page views are counted with Vercel Web Analytics. Only the page address (without anything after ?), the referrer, the browser, the OS and the country are sent. No cookies are used, and your word lists and practice records are never sent."
+  },
+  "version": {
+    "title": "Version and development",
+    "version": "Version",
+    "tech": "Built with",
+    "techList": "Next.js, React, PostgreSQL (Neon)",
+    "source": "Source code",
+    "newTab": "(opens in a new tab)",
+    "public": "This is a public repository. Anyone can view the source code.",
+    "licenses": "Licenses",
+    "licensesLink": "Open-source licenses"
+  },
+  "licenses": {
+    "meta": {
+      "title": "Licenses | Typle",
+      "description": "The open-source software and models Typle uses, and their licenses."
+    },
+    "back": "About Typle",
+    "title": "Open-source licenses",
+    "intro": "Typle uses the following open-source software and models. Each name opens the project's page. The full license texts are collected in “All license texts”.",
+    "fullText": "All license texts",
+    "filter": "Filter by name or license",
+    "count": "{shown} of {total}",
+    "loading": "Loading…",
+    "failed": "The license list could not be loaded.",
+    "newTab": "(opens in a new tab)",
+    "noText": "(no license text in the package)"
+  }
+}

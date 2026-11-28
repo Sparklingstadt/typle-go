@@ -1,0 +1,56 @@
+{
+  "title": "Interests",
+  "description": "Follow the official packs that fit your interests. The official pack list also shows them first.",
+  "parents": {
+    "language": "Languages",
+    "programming": "Programming"
+  },
+  "childrenLabel": "{parent}: details",
+  "children": {
+    "language": {
+      "zh": "Chinese",
+      "ru": "Russian",
+      "ko": "Korean",
+      "en": "English",
+      "es": "Spanish",
+      "fr": "French",
+      "de": "German",
+      "cs": "Czech",
+      "ja": "Japanese"
+    },
+    "programming": {
+      "go": "Go",
+      "kotlin": "Kotlin",
+      "java": "Java",
+      "typescript": "TypeScript",
+      "php": "PHP",
+      "ruby": "Ruby",
+      "sql": "SQL",
+      "linux": "Linux",
+      "vim": "Vim",
+      "test": "Testing",
+      "node": "Node.js",
+      "shell": "Shell",
+      "cloud": "Cloud"
+    }
+  },
+  "packs": {
+    "title": "Official packs for your interests",
+    "description": "“Add” follows the packs you switch on. Switching off a followed pack unfollows it. Check packs to follow or unfollow them all at once with the buttons below.",
+    "pick": "Choose interests to see the official packs that fit them here.",
+    "none": "No official packs fit the interests you chose.",
+    "lists": "Word lists",
+    "separator": ", ",
+    "switch": "Follow {name}",
+    "select": "Select {name}",
+    "selectAll": "Select all",
+    "selected": "{count, plural, one {# selected} other {# selected}}",
+    "followSelected": "Follow selected",
+    "unfollowSelected": "Unfollow selected",
+    "add": "Add",
+    "saving": "Saving…",
+    "done": "{followed, plural, =0 {} one {Followed # pack. } other {Followed # packs. }}{unfollowed, plural, =0 {} one {Unfollowed # pack.} other {Unfollowed # packs.}}",
+    "confirmTitle": "This includes unfollowing",
+    "confirmDescription": "{names} will be unfollowed. Their practice history will be deleted too."
+  }
+}

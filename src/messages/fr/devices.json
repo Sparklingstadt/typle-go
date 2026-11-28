@@ -1,0 +1,66 @@
+{
+  "title": "Appareils",
+  "description": "Enregistrez les ordinateurs et claviers sur lesquels vous vous entraînez. Choisissez-en un dans « <link>S’entraîner</link> » et vos résultats indiqueront l’appareil utilisé.",
+  "usage": "{count, plural, one {# entraînement} other {# entraînements}} · dernier {day}",
+  "neverUsed": "Pas encore utilisé",
+  "listHeading": "Appareils enregistrés",
+  "count": "{count, plural, one {# appareil} other {# appareils}}",
+  "add": "Ajouter un appareil",
+  "limit": "Vous pouvez enregistrer jusqu’à {max} appareils. Supprimez ceux que vous n’utilisez plus pour en ajouter.",
+  "inUse": "Utilisé",
+  "inUseDetail": "L’appareil utilisé pour l’entraînement dans ce navigateur",
+  "defaultDetail": "Disponible sans enregistrement. Il ne peut être ni renommé ni supprimé.",
+  "edit": "Modifier",
+  "editLabel": "Modifier {name}",
+  "delete": "Supprimer",
+  "deleteLabel": "Supprimer {name}",
+  "added": "Appareil « {name} » ajouté.",
+  "saved": "Appareil « {name} » enregistré.",
+  "deleted": "Appareil « {name} » supprimé.",
+  "deleteTitle": "Supprimer l’appareil « {name} » ?",
+  "deleteDescription": "{removal} {records}{current, select, yes { L’appareil utilisé pour l’entraînement dans ce navigateur repassera à « Par défaut ».} other {}}",
+  "deleteRemoval": "« {name} » sera retiré de la liste.",
+  "deleteRecords": "Les {count, plural, one {# résultat} other {# résultats}} obtenus sur cet appareil ne seront pas supprimés et garderont le nom de l’appareil au moment de l’entraînement.",
+  "deleteNoRecords": "Aucun résultat n’a été obtenu sur cet appareil.",
+  "empty": {
+    "title": "Aucun appareil enregistré",
+    "description": "Choisissez un appareil enregistré dans « S’entraîner » : vos résultats indiqueront l’appareil utilisé et vous pourrez les comparer par appareil.",
+    "example": "Ex. : MacBook Air (JIS), PC de bureau + HHKB (US)"
+  },
+  "current": {
+    "heading": "Appareil utilisé pour l’entraînement dans ce navigateur",
+    "change": "Modifier",
+    "changeLabel": "Modifier l’appareil utilisé pour l’entraînement dans ce navigateur (actuel : {device})",
+    "practice": "S’entraîner",
+    "noteSelected": "Lorsque vous vous entraînez dans « S’entraîner », cet appareil est enregistré avec vos résultats. Chaque navigateur mémorise son propre choix : vous pouvez en choisir un par ordinateur.",
+    "noteUnselected": "Tant qu’aucun appareil n’est sélectionné, aucun n’est enregistré avec vos résultats. Chaque navigateur mémorise son propre choix : vous pouvez en choisir un par ordinateur."
+  },
+  "dialog": {
+    "addTitle": "Ajouter un appareil",
+    "editTitle": "Modifier l’appareil",
+    "addDescription": "Enregistrez un appareil sur lequel vous vous entraînez.",
+    "editDescription": "Modifiez le nom affiché et la disposition / les notes.",
+    "name": "Nom de l’appareil",
+    "namePlaceholder": "Ex. : MacBook Air",
+    "nameHelp": "Affiché dans le menu des appareils de l’écran d’entraînement et dans vos résultats.",
+    "layout": "Disposition / notes",
+    "optional": " (facultatif)",
+    "layoutPlaceholder": "Ex. : JIS, US",
+    "layoutHelp": "Noter la disposition ou les réglages aide à distinguer les résultats lorsque vous les comparez.",
+    "renameNote": "Même si vous le renommez, vos résultats passés ({count, plural, one {# entraînement} other {# entraînements}}) garderont le nom utilisé à ce moment-là.",
+    "use": "Utiliser cet appareil pour l’entraînement dans ce navigateur",
+    "useHelp": "Lorsque vous vous entraînez dans « S’entraîner », cet appareil est enregistré avec vos résultats."
+  },
+  "menu": {
+    "label": "Appareil : {device}",
+    "locked": "Impossible de changer d’appareil pendant l’entraînement",
+    "change": "Changer d’appareil",
+    "unselected": "Appareil : non sélectionné",
+    "heading": "Appareil (modifiable uniquement avant de commencer)",
+    "manage": "Gérer les appareils"
+  },
+  "choice": {
+    "notSelected": "Non sélectionné",
+    "none": "Non sélectionné (ne pas enregistrer l’appareil)"
+  }
+}

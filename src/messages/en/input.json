@@ -1,0 +1,37 @@
+{
+  "title": "Input",
+  "metaTitle": "Input | Typle",
+  "description": "Settings for how you type during practice.",
+  "note": "This setting is saved in this browser.",
+  "unsaved": "The setting can't be saved, so it applies only while this page is open.",
+  "simpleSpecial": {
+    "heading": "Simple special-character input",
+    "description": "Lets you type letters with accents, tildes and other marks — like í, ó, ñ and č in Czech or Spanish — with the plain letter (i, o, n, c). Typing the marked letter itself is still correct. Russian Cyrillic letters also accept Latin input, for example привет → privet, школа → shkola and я → ya. Direct Cyrillic input is still correct.",
+    "label": "Use simple special-character input",
+    "hint": "When on, you can type á → a, č → c, ш → sh and я → ya."
+  },
+  "simpleTable": {
+    "heading": "Simple input reference",
+    "description": "The keys you can type instead of each letter when simple special-character input is on.",
+    "latin": "Latin letters with marks",
+    "other": "Other symbols",
+    "cyrillic": "Cyrillic (Russian)",
+    "letter": "Letter",
+    "key": "Type",
+    "capitals": "Capitals work the same way (Á → A, Ш → Sh or SH)."
+  },
+  "ignoreCase": {
+    "heading": "Ignore upper and lower case",
+    "description": "Treats upper and lower case, such as A and a, as the same letter. Typing with or without Shift is correct either way.",
+    "label": "Ignore upper and lower case",
+    "hint": "When on, capitals such as A and É count as correct when you type a and é (and the other way round)."
+  },
+  "romaji": {
+    "heading": "Romaji input for Japanese",
+    "description": "Words written in kana can be typed in romaji with the Japanese input method turned off. Every common spelling is accepted, such as shi or si for し and sha or sya for しゃ. Kana committed through a Japanese input method are accepted too. A romaji spelling is shown under the word while you practise.",
+    "kana": "Kana",
+    "keys": "Keys",
+    "syllabicN": "Before a consonant other than n and y, a single n is enough (かんじ → kanji).",
+    "smallTsu": "You can also double the consonant of the next kana (きって → kitte, まっちゃ → maccha)."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "checking": "Vérification de la connexion",
+  "signIn": "Se connecter",
+  "signInIntro": "Connectez-vous avec un compte <b>Sparklingstadt ID</b> ou <b>GitHub</b>. Sparklingstadt ID est un compte unique, utilisable dans tous les services Sparklingstadt.",
+  "signInWithSid": "Se connecter avec Sparklingstadt ID",
+  "signInWithGitHub": "Se connecter avec GitHub",
+  "signInDemo": "Essayer le compte de démonstration",
+  "demoNote": "Essayez sans compte. Le compte de démonstration est partagé par tous les visiteurs : ce que vous saisissez est visible par les autres. Il est réinitialisé chaque jour à 4 h (heure du Japon).",
+  "signInNote": "Vos listes et vos résultats d’entraînement sont enregistrés dans le compte utilisé pour vous connecter. La prochaine fois, connectez-vous de la même façon.",
+  "signInFailed": "Connexion impossible. Veuillez réessayer.",
+  "githubUser": "Utilisateur GitHub",
+  "ffpfUser": "Utilisateur FFPF ID",
+  "sidUser": "Utilisateur Sparklingstadt ID",
+  "menu": "Menu du compte",
+  "signedInWithGitHub": "Connecté avec GitHub",
+  "signedInWithFfpf": "Connecté avec FFPF ID",
+  "signedInWithSid": "Connecté avec Sparklingstadt ID",
+  "signedInWithPassword": "Connecté avec un identifiant",
+  "manageDevices": "Gérer les appareils",
+  "signOut": "Se déconnecter",
+  "signOutFailed": "Déconnexion impossible. Veuillez réessayer.",
+  "localLogin": {
+    "title": "Utiliser Typle sur ce Mac",
+    "description": "Commencez à vous entraîner avec les noms de 193 pays. Les listes et les résultats sont enregistrés dans une base de données propre à ce Mac.",
+    "start": "Commencer l’entraînement",
+    "failed": "Connexion impossible. Veuillez réessayer."
+  },
+  "typingDemo": {
+    "word1": {
+      "input": "bienvenue",
+      "meaning": "Ravi de vous voir"
+    },
+    "word2": {
+      "input": "pratique",
+      "meaning": "Un peu chaque jour"
+    },
+    "word3": {
+      "input": "clavier",
+      "meaning": "Dix doigts, un rythme"
+    }
+  }
+}
