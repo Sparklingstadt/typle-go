@@ -18,8 +18,11 @@ if (fs.existsSync(file)) {
   }
 }
 
+// PORT is Next.js's port here: the Go server keeps its own (127.0.0.1:8081), or it would take Next.js's.
+const { PORT: _nextPort, ...goEnv } = env
+
 const children = [
-  spawn('go', ['run', './server/cmd/typle-web'], { cwd: root, env, stdio: 'inherit' }),
+  spawn('go', ['run', './server/cmd/typle-web'], { cwd: root, env: goEnv, stdio: 'inherit' }),
   spawn(process.execPath, [require.resolve('next/dist/bin/next'), 'dev', '--hostname', '127.0.0.1'], { cwd: root, env, stdio: 'inherit' }),
 ]
 let stopping = false

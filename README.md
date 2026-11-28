@@ -131,7 +131,11 @@ npm run typecheck && npm test
   - `DATABASE_URL` に、`npm run db:migrate` を流した空の DB を渡します
 - ブラウザで `npm run dev` を動かし、開発用ログインからフォロー、練習、記録の保存、すべての端末からのログアウトまでを手で通した
 
-本物の GitHub・Sparklingstadt ID でのログインは試していません（E2E は偽のプロバイダーが相手です）。
+- 本物の GitHub（手元用の OAuth App）で、`npm run dev` の `http://localhost:3000` からログインした
+  - 2つのブラウザでログインでき、ユーザー・アカウント・セッションの行が Better Auth の規則どおりに書かれ、`/api/workspace` が読めた
+  - 開始したブラウザとは別のブラウザに届いた戻りは `state_mismatch` で断った
+
+本物の Sparklingstadt ID でのログインは試していません（E2E は偽のプロバイダーが相手です）。
 
 ## typle-r との違い
 
