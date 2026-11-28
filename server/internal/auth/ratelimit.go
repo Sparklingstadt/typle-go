@@ -26,6 +26,9 @@ var (
 	}
 )
 
+// maxWindows is the most address-and-path counts kept at once.
+const maxWindows = 100_000
+
 type window struct {
 	start time.Time
 	count int
@@ -58,6 +61,11 @@ func (l *limiter) allow(ip, route string, now time.Time) (ok bool, wait time.Dur
 			}
 		}
 		l.swept = now
+	}
+	// A flood of addresses cannot grow the map without end: past maxWindows everything is forgotten, which only
+	// restarts the counts.
+	if len(l.windows) >= maxWindows {
+		l.windows = map[string]*window{}
 	}
 	key := ip + " " + route
 	w := l.windows[key]

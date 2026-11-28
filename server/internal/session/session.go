@@ -92,6 +92,10 @@ func encodeURIComponent(s string) string {
 // and is only taken together with the session cookie of that token. Signing out of every device does not read it, so a
 // stolen login is ended there at once; elsewhere a deleted session may still be served until the copy runs out.
 
+// cachePrefix sets the cache's signature apart from a session token's, which is signed with the same secret: a token
+// has no "." in it, so no signed token is ever a signed cache.
+const cachePrefix = "session_data."
+
 type cached struct {
 	Token   string `json:"t"`
 	Sub     string `json:"s"`
@@ -104,7 +108,7 @@ type cached struct {
 func CacheValue(token string, s Session, expires time.Time, secret string) string {
 	body, _ := json.Marshal(cached{Token: token, Sub: s.Sub, Name: s.Name, Image: s.Image, Expires: expires.UnixMilli()})
 	payload := base64.RawURLEncoding.EncodeToString(body)
-	return payload + "." + base64.RawURLEncoding.EncodeToString(mac(payload, secret))
+	return payload + "." + base64.RawURLEncoding.EncodeToString(mac(cachePrefix+payload, secret))
 }
 
 // ReadCache is the session a session_data cookie holds for token, while it lasts at now. ok is false for a value of
@@ -115,7 +119,7 @@ func ReadCache(value, token, secret string, now time.Time) (Session, bool) {
 		return Session{}, false
 	}
 	sent, err := base64.RawURLEncoding.DecodeString(signature)
-	if err != nil || !hmac.Equal(sent, mac(payload, secret)) {
+	if err != nil || !hmac.Equal(sent, mac(cachePrefix+payload, secret)) {
 		return Session{}, false
 	}
 	body, err := base64.RawURLEncoding.DecodeString(payload)

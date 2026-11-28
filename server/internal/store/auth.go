@@ -164,6 +164,11 @@ func (s *Store) DeleteUserSessions(ctx context.Context, userID string) error {
 
 // SaveVerification keeps value under identifier until expires: a login's state, read back by its callback.
 func (s *Store) SaveVerification(ctx context.Context, identifier, value string, now, expires time.Time) error {
+	// Logins that were started and never came back leave their state behind: the ended ones go, so the table stays
+	// as small as the logins under way.
+	if _, err := s.pool.Exec(ctx, `DELETE FROM typle_auth_verifications WHERE expires_at < $1`, now); err != nil {
+		return err
+	}
 	_, err := s.pool.Exec(ctx, `INSERT INTO typle_auth_verifications (id, identifier, value, expires_at, created_at, updated_at)
 		VALUES ($1, $2, $3, $4, $5, $5)`, NewID(), identifier, value, expires, now)
 	return err

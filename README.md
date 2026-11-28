@@ -43,6 +43,7 @@
   - ログアウトのあとは `typle-sid-relogin` を置き、次のログインで `prompt=login` を付ける
 - GitHub は scope なし（PKCE 付き）です。名前はプロフィールの名前、空ならログイン名を使います。
 - POST はすべて AUTH_URL と同じ Origin のときだけ受けます。state は DB と署名付き Cookie の両方で照らし合わせ、1回しか使えません。
+- `/api/auth/get-session` の答えに、セッションのトークンは入れません（Better Auth は入れます）。画面は読まないうえ、トークンの Cookie は HttpOnly でスクリプトから読めないようにしてあるためです。
 - Cookie キャッシュも typle-r と同じく使います。
   - API（`/api/workspace` など）は、キャッシュの間（既定300秒）セッションの行を読まずに答えます。
   - すべての端末からのログアウトはキャッシュを使いません。
@@ -93,6 +94,15 @@ npm run dev
 `npm run dev` は、Go のサーバー（`127.0.0.1:8081`）と `next dev`（`127.0.0.1:3000`）を一緒に起動し、どちらかが止まるともう片方も止めます。`http://localhost:3000` を開きます。Go だけなら `npm run dev:go`、Next.js だけなら `npm run dev:next` です。
 
 本番では、Go のサーバー（`go build ./server/cmd/typle-web`、`PORT` で待ち受け）と Next.js（`npm run build && npm start`）を別々に動かし、Next.js には、ビルドのときに `TYPLE_API_URL`（Go の URL）を渡します（`TYPLE_API_URL=https://api.example.com npm run build`）。転送先は `next build` のときに決まり、`next start` のときには読みません。
+
+## 本番で気を付けること
+
+- **Go のサーバーを直接インターネットに出さない。** 受けるのは Next.js からの転送だけにします（`PORT` で待ち受けるときは、ネットワークの設定で Next.js からだけ届くようにします）。
+- **Next.js の前に、`X-Forwarded-For` を付けるプロキシーを置く。** ロードバランサーや CDN のことです。
+  - Go は、このヘッダーの最後の値（いちばん近いプロキシーが足したもの）を、クライアントのアドレスとして回数制限に使います。
+  - Next.js は、クライアントが自分で付けた `X-Forwarded-For` をそのまま Go に渡します。そのため、前にプロキシーが無いと、アドレスを偽って回数制限をすり抜けられます。
+- `BETTER_AUTH_SECRET` は長い乱数にします。ログインの Cookie の署名に使うので、漏れると誰のログインでも作れます。
+- `CRON_SECRET` を知っていると、デモアカウントのデータを見本に戻せます。
 
 ## テスト
 

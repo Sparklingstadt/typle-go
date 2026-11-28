@@ -130,6 +130,10 @@ func (h *harness) sessionUser() map[string]any {
 	if strings.TrimSpace(body) == "null" {
 		return nil
 	}
+	// The session's token stays in its HttpOnly cookie: the answer a script can read does not carry it.
+	if strings.Contains(body, `"token"`) {
+		h.t.Fatalf("get-session answers the session token: %s", body)
+	}
 	var answer struct {
 		User map[string]any `json:"user"`
 	}

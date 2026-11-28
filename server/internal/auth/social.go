@@ -145,6 +145,8 @@ func orDefault(s, fallback string) string {
 func (h *Handler) callback(w http.ResponseWriter, r *http.Request, provider string) {
 	query := r.URL.Query()
 	state := query.Get("state")
+	// The answer sets the login's cookie: no cache may keep it.
+	w.Header().Set("Cache-Control", "private, no-store")
 	fail := func(errorURL, code string, err error) {
 		if err != nil {
 			log.Printf("callback %s: %s: %v", provider, code, err)

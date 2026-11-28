@@ -200,7 +200,6 @@ type sessionJSON struct {
 type sessionBody struct {
 	ID        string    `json:"id"`
 	ExpiresAt time.Time `json:"expiresAt"`
-	Token     string    `json:"token"`
 	CreatedAt time.Time `json:"createdAt"`
 	UpdatedAt time.Time `json:"updatedAt"`
 	IPAddress *string   `json:"ipAddress"`
@@ -250,7 +249,9 @@ func (h *Handler) getSession(w http.ResponseWriter, r *http.Request) {
 	}
 	h.setCache(w, token, u)
 	reply(w, http.StatusOK, sessionJSON{
-		Session: sessionBody{ID: s.ID, ExpiresAt: s.ExpiresAt, Token: s.Token, CreatedAt: s.CreatedAt, UpdatedAt: s.UpdatedAt,
+		// Better Auth also answers the session's token here. The screens do not read it, and the cookie that holds it is
+		// HttpOnly so that a script cannot: it is left out.
+		Session: sessionBody{ID: s.ID, ExpiresAt: s.ExpiresAt, CreatedAt: s.CreatedAt, UpdatedAt: s.UpdatedAt,
 			IPAddress: optional(s.IPAddress), UserAgent: optional(s.UserAgent), UserID: s.UserID},
 		User: userJSON(u),
 	})
@@ -396,11 +397,17 @@ func methodNotAllowed(w http.ResponseWriter, allow string) {
 	refuse(w, http.StatusMethodNotAllowed, "methodNotAllowed")
 }
 
-// clientIP is the address the session row keeps: the first X-Forwarded-For hop behind a proxy, else the peer's.
+// clientIP is the client's address, for the rate limit and the session row: the last X-Forwarded-For entry, which is
+// the one the nearest proxy added (a load balancer that appends, or one that overwrites the header), else the peer's.
+// The first entry is whatever the client sent, so it is never used: taking it would let anyone pick their own address
+// and step around the limits. An entry that is not an IP address is ignored. Next.js passes a client's own header on
+// unchanged, so in production a proxy that sets the header must stand in front of it (README).
 func clientIP(r *http.Request) string {
-	if forwarded := r.Header.Get("X-Forwarded-For"); forwarded != "" {
-		first, _, _ := strings.Cut(forwarded, ",")
-		return strings.TrimSpace(first)
+	if values := r.Header.Values("X-Forwarded-For"); len(values) > 0 {
+		entries := strings.Split(values[len(values)-1], ",")
+		if ip := net.ParseIP(strings.TrimSpace(entries[len(entries)-1])); ip != nil {
+			return ip.String()
+		}
 	}
 	host, _, err := net.SplitHostPort(r.RemoteAddr)
 	if err != nil {
