@@ -9,7 +9,7 @@
     "api": {
       "root": ".",
       "framework": "go",
-      "buildCommand": "go build -o \"$VERCEL_OUTPUT_FILE\" ./server/cmd/typle-web"
+      "entrypoint": "server/cmd/typle-web/main.go"
     }
   },
   "rewrites": [
