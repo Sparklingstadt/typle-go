@@ -1,5 +1,7 @@
 # typle-go
 
+[![CI](https://github.com/Sparklingstadt/typle-go/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sparklingstadt/typle-go/actions/workflows/ci.yml)
+
 [typle-r](https://github.com/Sparklingstadt/typle-r)（v2.68.1）のバックエンドを Go に置き換えたものです。画面は typle-r と同じ Next.js のままで、API とログインだけを Go のサーバーが受け持ちます。typle-r が v2.46.10 まで取っていた「Next.js が画面、Go が `/api`」の形に戻したものです。
 
 | 部分 | 場所 | 中身 |
