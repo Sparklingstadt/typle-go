@@ -1,0 +1,108 @@
+# Checks typle-go on each pull request and push to main: the Go server against a PostgreSQL made by its own migration
+# command, the screens' types, lint and unit tests, and typle-r's end-to-end tests on the Next.js build and the Go server.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: typle
+          POSTGRES_PASSWORD: typle
+          POSTGRES_DB: typle_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U typle -d typle_test"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      TYPLE_TEST_DATABASE_URL: postgres://typle:typle@localhost:5432/typle_test
+      # An empty database of its own for the migration tests, which drop and make its tables.
+      TYPLE_TEST_MIGRATE_DATABASE_URL: postgres://typle:typle@localhost:5432/typle_migrate
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+      - name: Format
+        run: test -z "$(gofmt -l server)" || { gofmt -l server; exit 1; }
+      - run: go vet ./...
+      - name: Migrate the test database
+        run: go run ./server/cmd/typle-migrate
+        env:
+          DATABASE_URL: ${{ env.TYPLE_TEST_DATABASE_URL }}
+      - name: Make the migration tests' database
+        run: psql "$TYPLE_TEST_DATABASE_URL" -c 'CREATE DATABASE typle_migrate'
+      - run: go test ./...
+
+  node:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: typle
+          POSTGRES_PASSWORD: typle
+          POSTGRES_DB: typle_e2e
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U typle -d typle_e2e"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgres://typle:typle@localhost:5432/typle_e2e
+      TYPLE_E2E_SKIP_SCREENSHOTS: "1"
+      TYPLE_E2E_WORKERS: "4"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Migrate the database
+        run: npm run db:migrate
+      # Builds the Go server once, so that the test run does not wait for it to compile.
+      - run: go build ./server/cmd/typle-web
+      - name: Build the screens
+        run: npm run build
+      - run: npm run test:e2e
+      - name: Keep the traces of failed tests
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: playwright-traces
+          path: test-results/
+          retention-days: 7

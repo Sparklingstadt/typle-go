@@ -13,6 +13,9 @@ function e2eWorkers(value: string | undefined): number | string {
 
 export default defineConfig({
   testDir: './tests/e2e',
+  // The screenshots are compared with images taken on macOS (*-darwin.png); a Linux runner draws text differently, so
+  // the CI leaves them out (TYPLE_E2E_SKIP_SCREENSHOTS=1, .github/workflows/ci.yml).
+  testIgnore: process.env.TYPLE_E2E_SKIP_SCREENSHOTS === '1' ? ['**/screenshots.spec.ts'] : [],
   fullyParallel: true,
   // Every test shares one next start, so more browsers stop paying off long before the cores run
   // out: on a 14-core Mac (2026-11-10) the suite took about 63 s with 4 workers, 56 s with 5 or 6, 61 s with 7

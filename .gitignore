@@ -56,3 +56,4 @@ next-env.d.ts
 
 # The throwaway database of the Go tests (README)
 /tmp/
+/typle-web
